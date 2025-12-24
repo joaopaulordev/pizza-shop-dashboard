@@ -1,0 +1,76 @@
+pnpm create vite@latest
+
+pnpm i react-router
+
+pnpm i react-helmet-async
+
+pnpm dlx shadcn@latest add input
+pnpm dlx shadcn@latest add label
+
+pnpm i react-hook-form zod @hookform/resolvers
+
+pnpm i sonner
+
+pnpm dlx shadcn@latest add separator
+pnpm dlx shadcn@latest add dropdown-menu
+pnpm dlx shadcn@latest add table
+pnpm dlx shadcn@latest add select
+pnpm dlx shadcn@latest add dialog
+pnpm dlx shadcn@latest add card
+pnpm dlx shadcn@latest add skeleton
+pnpm dlx shadcn@latest add textarea
+pnpm dlx shadcn@latest add calendar popover
+
+pnpm i recharts
+
+pnpm add @tanstack/react-query
+
+pnpm add axios
+
+pnpm i date-fns
+
+pnpm add -D vitest
+pnpm i -D @testing-library/react
+pnpm i -D @testing-library/jest-dom
+pnpm i -D happy-dom
+pnpm i -D @testing-library/user-event
+
+pnpm i -D msw
+pnpm msw init public
+
+pnpm create playwright
+pnpm playwright test --ui
+
+
+
+
+-------------------Dockerfile - Docker-compose ---------------------------------
+docker-compose up --build
+docker-compose up --build --force-recreate
+docker-compose up -d
+docker-compose down
+
+docker start django-docker
+docker stop django-docker
+docker rm xxx xxx
+docker ps -a
+
+docker logs 5e39ac0c34c1
+
+---------------------Configurando Git-------------------------------------------
+git init
+git log
+git status
+git add .
+git commit -m "Implemented everything" --no-verify
+
+git branch -M main
+git remote add origin https://github.com/joaopaulordev/pizza-shop-dashboard.git
+git push -u origin main
+git push -f origin main
+git pull origin main
+---------
+git remote
+git remote rm origin
+git fetch origin main
+---------
